@@ -14,13 +14,30 @@ h1,h2,h3{font-family:Roboto,Arial,sans-serif;font-weight:700}
 input{font:inherit}
 </style>
 <style>[hidden]{display:none!important} img{max-width:100%}</style>
+<style>
+.nav-link{transition:background .15s ease}
+.nav-link:hover,.nav-link.active{background:#1E6FB8!important}
+.nav-link.promo:hover{background:#B81F25!important}
+.btn{transition:background .15s ease,color .15s ease,box-shadow .15s ease,transform .15s ease}
+.btn:hover{box-shadow:0 6px 16px rgba(19,41,75,.25);transform:translateY(-1px)}
+.btn-solid:hover{background:#1E6FB8!important}
+.btn-blue:hover{background:#13294B!important}
+.btn-outline:hover{background:#13294B!important;color:#FFFFFF!important;border-color:#13294B!important}
+.btn-wa:hover{background:#1E8A3A!important}
+.card{transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{box-shadow:0 10px 28px rgba(19,41,75,.14);transform:translateY(-3px)}
+.chip:hover{background:#13294B!important;color:#FFFFFF!important}
+footer a:hover{color:#FFFFFF!important;text-decoration:underline}
+.link-more:hover{text-decoration:underline}
+input:focus,select:focus,textarea:focus{outline:2px solid #1E6FB8;outline-offset:1px}
+</style>
 </head>
 <body>
 <div style="font-family: Roboto, Arial, sans-serif; color: #2B2F36; background: #FFFFFF; min-height: 100vh; position: relative">
 
 <header style="border-bottom: 1px solid #E3E8F0; background: #FFFFFF">
 <div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px 36px; align-items: center; justify-content: space-between">
-<a href="#" style="display: flex; align-items: center; gap: 12px">
+<a href="index.html" style="display: flex; align-items: center; gap: 12px">
 <img src="assets/emblem.png" alt="" style="width: 64px; height: 67px; object-fit: contain">
 <span style="display: flex; flex-direction: column; line-height: 1">
 <span style="font-family: 'Roboto Condensed', Arial, sans-serif; font-weight: 700; font-size: 28px; color: #D7282F">EXCELLENT PLAST</span>
@@ -31,22 +48,22 @@ input{font:inherit}
 <div style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E6FB8" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div style="font-size: 14px; line-height: 1.45; color: #4A5568">[Пн-пт: 00:00-00:00]<br>[Сб: 00:00-00:00]</div></div>
 <div style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E6FB8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><div style="display: flex; flex-direction: column; font-size: 16px; font-weight: 700; line-height: 1.4"><a href="tel:+77003506860" style="color: #13294B">+7 700 350 68 60</a><a href="tel:+77777679148" style="color: #13294B">+7 777 767 91 48</a></div></div>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
-<a href="#call" style="padding: 12px 18px; border: 2px solid #1E6FB8; border-radius: 4px; color: #1E6FB8; font-weight: 600; font-size: 15px">Заказать звонок</a>
-<a href="#measure" style="padding: 14px 20px; background: #13294B; border-radius: 4px; color: #FFFFFF; font-weight: 600; font-size: 15px">Вызвать замерщика</a>
+<a class="btn btn-outline" href="kontakty.html#form" style="padding: 12px 18px; border: 2px solid #1E6FB8; border-radius: 4px; color: #1E6FB8; font-weight: 600; font-size: 15px">Заказать звонок</a>
+<a class="btn btn-solid" href="index.html#measure" style="padding: 14px 20px; background: #13294B; border-radius: 4px; color: #FFFFFF; font-weight: 600; font-size: 15px">Вызвать замерщика</a>
 </div>
 </div>
 </div>
 <nav aria-label="Главное меню" style="background: #13294B">
 <div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; gap: 0 4px; font-weight: 600; font-size: 15px">
-<a href="#" style="padding: 15px 14px; color: #FFFFFF; background: #D7282F">Акции</a>
-<a href="#" style="padding: 15px 14px; color: #FFFFFF">Цены</a>
-<a href="#" style="padding: 15px 14px; color: #FFFFFF">Калькулятор</a>
-<a href="#" style="padding: 15px 14px; color: #FFFFFF">Наши работы</a>
-<a href="#" style="padding: 15px 14px; color: #FFFFFF">Дилерам</a>
-<a href="#" style="padding: 15px 14px; color: #FFFFFF">Производство</a>
-<a href="materials.html" style="padding: 15px 14px; color: #FFFFFF">Материалы</a>
-<a href="#" style="padding: 15px 14px; color: #FFFFFF">Сертификаты</a>
-<a href="#" style="padding: 15px 14px; color: #FFFFFF">Контакты</a>
+<a class="nav-link promo" href="akcii.html" style="padding: 15px 14px; color: #FFFFFF; background: #D7282F">Акции</a>
+<a class="nav-link" href="ceny.html" style="padding: 15px 14px; color: #FFFFFF">Цены</a>
+<a class="nav-link" href="calculator.html" style="padding: 15px 14px; color: #FFFFFF">Калькулятор</a>
+<a class="nav-link" href="raboty.html" style="padding: 15px 14px; color: #FFFFFF">Наши работы</a>
+<a class="nav-link" href="dileram.html" style="padding: 15px 14px; color: #FFFFFF">Дилерам</a>
+<a class="nav-link" href="proizvodstvo.html" style="padding: 15px 14px; color: #FFFFFF">Производство</a>
+<a class="nav-link" href="materials.html" style="padding: 15px 14px; color: #FFFFFF">Материалы</a>
+<a class="nav-link" href="sertifikaty.html" style="padding: 15px 14px; color: #FFFFFF">Сертификаты</a>
+<a class="nav-link" href="kontakty.html" style="padding: 15px 14px; color: #FFFFFF">Контакты</a>
 </div>
 </nav>
 </header>
@@ -58,8 +75,8 @@ input{font:inherit}
 <p style="margin: 0; font-size: 20px; line-height: 1.5; color: #2B2F36; font-weight: 500">Производим окна на собственном заводе с 2011 года.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A5568; max-width: 560px">Окна и двери ПВХ, алюминиевые витражи, входные группы и остекление балконов. Монтаж под ключ в Карагандинской, Акмолинской, Улытауской, Павлодарской областях и Костанае.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-<a href="#measure" style="padding: 16px 28px; background: #13294B; border-radius: 4px; color: #FFFFFF; font-weight: 600; font-size: 16px">Бесплатный замер</a>
-<a href="#" style="padding: 16px 28px; background: #FFFFFF; border: 2px solid #13294B; border-radius: 4px; color: #13294B; font-weight: 600; font-size: 16px">Рассчитать стоимость</a>
+<a class="btn btn-solid" href="index.html#measure" style="padding: 16px 28px; background: #13294B; border-radius: 4px; color: #FFFFFF; font-weight: 600; font-size: 16px">Бесплатный замер</a>
+<a class="btn btn-outline" href="calculator.html" style="padding: 16px 28px; background: #FFFFFF; border: 2px solid #13294B; border-radius: 4px; color: #13294B; font-weight: 600; font-size: 16px">Рассчитать стоимость</a>
 </div>
 </div>
 <div style="flex: 1 1 440px; min-width: 0; background: #13294B; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
@@ -81,30 +98,30 @@ input{font:inherit}
 <h2 style="margin: 0 0 12px; font-size: 30px; color: #13294B">Что мы делаем</h2>
 <p style="margin: 0 0 36px; font-size: 17px; color: #4A5568">Полный цикл: от замера и производства до установки и сервиса.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 24px">
-<a href="#" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: окна в квартире</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Окна ПВХ</h3><div style="font-size: 15px; color: #4A5568">Для квартир и частных домов, любой конфигурации</div></div></a>
-<a href="#" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: балкон</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Балконы и лоджии</h3><div style="font-size: 15px; color: #4A5568">Тёплое и холодное остекление, нестандартные проёмы</div></div></a>
-<a href="#" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: дверь ПВХ</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Двери ПВХ</h3><div style="font-size: 15px; color: #4A5568">Входные, балконные и межкомнатные</div></div></a>
-<a href="#" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: витраж</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Алюминиевые витражи</h3><div style="font-size: 15px; color: #4A5568">Фасады, офисные перегородки</div></div></a>
-<a href="#" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: входная группа</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Входные группы</h3><div style="font-size: 15px; color: #4A5568">Для магазинов, офисов и общественных зданий</div></div></a>
-<a href="#" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: откос</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Откосы и комплектующие</h3><div style="font-size: 15px; color: #4A5568">Откосы, подоконники, отливы, москитные сетки</div></div></a>
+<a class="card" href="ceny.html" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: окна в квартире</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Окна ПВХ</h3><div style="font-size: 15px; color: #4A5568">Для квартир и частных домов, любой конфигурации</div></div></a>
+<a class="card" href="ceny.html" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: балкон</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Балконы и лоджии</h3><div style="font-size: 15px; color: #4A5568">Тёплое и холодное остекление, нестандартные проёмы</div></div></a>
+<a class="card" href="ceny.html" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: дверь ПВХ</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Двери ПВХ</h3><div style="font-size: 15px; color: #4A5568">Входные, балконные и межкомнатные</div></div></a>
+<a class="card" href="ceny.html" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: витраж</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Алюминиевые витражи</h3><div style="font-size: 15px; color: #4A5568">Фасады, офисные перегородки</div></div></a>
+<a class="card" href="ceny.html" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: входная группа</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Входные группы</h3><div style="font-size: 15px; color: #4A5568">Для магазинов, офисов и общественных зданий</div></div></a>
+<a class="card" href="ceny.html" style="display: flex; flex-direction: column; border: 1px solid #E3E8F0; border-radius: 6px; overflow: hidden; color: #2B2F36"><div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #EEF3F9; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото: откос</div><div style="padding: 20px 22px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Откосы и комплектующие</h3><div style="font-size: 15px; color: #4A5568">Откосы, подоконники, отливы, москитные сетки</div></div></a>
 </div>
 </section>
 
 <section style="max-width: 1280px; margin: 0 auto; padding: 48px 32px">
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between; margin-bottom: 32px">
 <div><h2 style="margin: 0 0 12px; font-size: 30px; color: #13294B">Материалы</h2><p style="margin: 0; font-size: 17px; color: #4A5568">Профильные системы, с которыми мы работаем</p></div>
-<a href="materials.html" style="font-weight: 600; font-size: 16px">Все материалы →</a>
+<a href="materials.html" class="link-more" style="font-weight: 600; font-size: 16px">Все материалы →</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 24px">
-<a href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
+<a class="card" href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
 <img src="assets/prof-bello60.jpg" alt="Bello 60" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; display: block">
 <div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Bello 60</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">Серия 60. [Камер, для чего подходит]</div></div>
 </a>
-<a href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
+<a class="card" href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
 <img src="assets/proflex65.jpg" alt="Proflex 65" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; display: block">
 <div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Proflex 65</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">4 камеры · монтажная ширина 65 мм</div></div>
 </a>
-<a href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
+<a class="card" href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
 <img src="assets/proflex75.jpg" alt="Proflex 75" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; display: block">
 <div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Proflex 75</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">5 камер · монтажная ширина 75 мм</div></div>
 </a>
@@ -117,10 +134,10 @@ input{font:inherit}
 <h2 style="margin: 0 0 12px; font-size: 30px">Бесплатный выезд замерщика</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #C9D6EA">Оставьте имя и телефон - перезвоним, согласуем время и рассчитаем точную стоимость на месте.</p>
 </div>
-<form style="flex: 1 1 460px; min-width: 0; display: flex; flex-wrap: wrap; gap: 12px">
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Имя<input type="text" placeholder="Ваше имя" style="padding: 14px 16px; border: 0; border-radius: 4px; font-size: 16px; color: #2B2F36"></label>
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Телефон<input type="tel" placeholder="+7 ___ ___ __ __" style="padding: 14px 16px; border: 0; border-radius: 4px; font-size: 16px; color: #2B2F36"></label>
-<button type="button" style="flex: 1 1 100%; padding: 16px; background: #1E6FB8; color: #FFFFFF; border: 0; border-radius: 4px; font-size: 16px; font-weight: 600; cursor: pointer">Вызвать замерщика</button>
+<form data-wa="Заявка на замер с сайта" style="flex: 1 1 460px; min-width: 0; display: flex; flex-wrap: wrap; gap: 12px">
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Имя<input type="text" name="Имя" required placeholder="Ваше имя" style="padding: 14px 16px; border: 0; border-radius: 4px; font-size: 16px; color: #2B2F36"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Телефон<input type="tel" name="Телефон" required placeholder="+7 ___ ___ __ __" style="padding: 14px 16px; border: 0; border-radius: 4px; font-size: 16px; color: #2B2F36"></label>
+<button class="btn btn-blue" type="button" style="flex: 1 1 100%; padding: 16px; background: #1E6FB8; color: #FFFFFF; border: 0; border-radius: 4px; font-size: 16px; font-weight: 600; cursor: pointer">Вызвать замерщика</button>
 </form>
 </div>
 </section>
@@ -141,7 +158,7 @@ input{font:inherit}
 <div style="max-width: 1280px; margin: 0 auto; padding: 72px 32px">
 <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between; margin-bottom: 32px">
 <div><h2 style="margin: 0 0 12px; font-size: 30px; color: #13294B">Наши объекты</h2><p style="margin: 0; font-size: 17px; color: #4A5568">Более 40 объектов для застройщиков и госзаказчиков</p></div>
-<a href="#" style="font-weight: 600; font-size: 16px">Все работы →</a>
+<a href="raboty.html" class="link-more" style="font-weight: 600; font-size: 16px">Все работы →</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 24px">
 <div style="background: #FFFFFF; border-radius: 6px; overflow: hidden"><div data-picture-slot style="width: 100%; aspect-ratio: 4 / 3; background: #DDE5F0; display: flex; align-items: center; justify-content: center; color: #6B7A90; font-size: 14px">Фото объекта</div><div style="padding: 18px 22px"><h3 style="margin: 0 0 4px; font-size: 20px; color: #13294B">ЖК «Монако»</h3><div style="font-size: 14px; color: #4A5568">FACADE COMPANY KZ</div></div></div>
@@ -159,11 +176,11 @@ input{font:inherit}
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
 <span style="color: #FFFFFF; font-weight: 600">Компания</span>
-<a href="#" style="color: #C9D6EA">Производство</a><a href="#" style="color: #C9D6EA">Материалы</a><a href="#" style="color: #C9D6EA">Сертификаты</a><a href="#" style="color: #C9D6EA">Дилерам</a>
+<a href="proizvodstvo.html" style="color: #C9D6EA">Производство</a><a href="materials.html" style="color: #C9D6EA">Материалы</a><a href="sertifikaty.html" style="color: #C9D6EA">Сертификаты</a><a href="dileram.html" style="color: #C9D6EA">Дилерам</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
 <span style="color: #FFFFFF; font-weight: 600">Клиентам</span>
-<a href="#" style="color: #C9D6EA">Акции</a><a href="#" style="color: #C9D6EA">Цены</a><a href="#" style="color: #C9D6EA">Калькулятор</a><a href="#" style="color: #C9D6EA">Наши работы</a>
+<a href="akcii.html" style="color: #C9D6EA">Акции</a><a href="ceny.html" style="color: #C9D6EA">Цены</a><a href="calculator.html" style="color: #C9D6EA">Калькулятор</a><a href="raboty.html" style="color: #C9D6EA">Наши работы</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px">
 <span style="color: #FFFFFF; font-weight: 600">Контакты</span>
@@ -182,7 +199,7 @@ input{font:inherit}
 <button type="button" aria-label="Закрыть" id="wa-close" style="position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; border: 0; background: transparent; font-size: 22px; color: #6B7A90; cursor: pointer">×</button>
 <div style="font-weight: 700; font-size: 17px; color: #13294B; padding-right: 32px">Здравствуйте!</div>
 <div style="font-size: 15px; color: #4A5568; line-height: 1.5; margin: 6px 0 14px">Есть вопросы по окнам? Напишите нам в WhatsApp, и мы быстро ответим.</div>
-<a href="https://wa.me/77003506860" style="display: block; text-align: center; padding: 12px; background: #25A244; color: #FFFFFF; border-radius: 6px; font-weight: 600">Написать в WhatsApp</a>
+<a class="btn btn-wa" href="https://wa.me/77003506860" style="display: block; text-align: center; padding: 12px; background: #25A244; color: #FFFFFF; border-radius: 6px; font-weight: 600">Написать в WhatsApp</a>
 </div>
 
 <a href="https://wa.me/77003506860" aria-label="WhatsApp" style="width: 60px; height: 60px; border-radius: 50%; background: #25A244; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(37,162,68,.4)"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 9.5c.3 2 2.2 4 4.5 4.6l1-1.1 1.7.8c-.2 1-1 1.7-2 1.7-3 0-6.3-3.2-6.3-6.2 0-1 .7-1.8 1.7-2l.8 1.7z"/></svg></a>
@@ -190,5 +207,10 @@ input{font:inherit}
 
 </div>
 <script>setTimeout(function(){var p=document.getElementById("wa-pop");if(p&&!sessionStorage.getItem("waClosed"))p.hidden=false},15000);document.getElementById("wa-close").onclick=function(){document.getElementById("wa-pop").hidden=true;try{sessionStorage.setItem("waClosed","1")}catch(e){}};</script>
+<script>
+document.querySelectorAll('form[data-wa]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var lines=[f.getAttribute('data-wa')];f.querySelectorAll('input,select,textarea').forEach(function(el){if(el.type==='submit'||el.type==='file')return;var v=el.type==='checkbox'?(el.checked?'да':''):el.value.trim();if(v){var l=el.closest('label');lines.push((l?l.childNodes[0].textContent.trim():el.name)+': '+v)}});
+window.open('https://wa.me/77003506860?text='+encodeURIComponent(lines.join('\n')),'_blank');});});
+</script>
 </body>
 </html>
