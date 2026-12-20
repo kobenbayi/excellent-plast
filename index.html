@@ -19,17 +19,23 @@ input{font:inherit}
 .nav-link:hover,.nav-link.active{background:#1E6FB8!important}
 .nav-link.promo:hover{background:#B81F25!important}
 .btn{transition:background .15s ease,color .15s ease,box-shadow .15s ease,transform .15s ease}
-.btn:hover{box-shadow:0 6px 16px rgba(19,41,75,.25);transform:translateY(-1px)}
-.btn-solid:hover{background:#1E6FB8!important}
-.btn-blue:hover{background:#13294B!important}
-.btn-outline:hover{background:#13294B!important;color:#FFFFFF!important;border-color:#13294B!important}
-.btn-wa:hover{background:#1E8A3A!important}
+.btn{cursor:pointer}
+.btn:hover{box-shadow:0 8px 20px rgba(10,24,48,.35);transform:translateY(-2px)}
+.btn:active{transform:translateY(0);box-shadow:none}
+.btn-solid:hover{background:#08152B!important;filter:brightness(.85)}
+.btn-blue:hover{background:#155A99!important}
+.btn-outline:hover{background:#1E6FB8!important;color:#FFFFFF!important;border-color:#1E6FB8!important}
+.btn-wa:hover{background:#1A7F35!important}
 .card{transition:box-shadow .2s ease,transform .2s ease}
 .card:hover{box-shadow:0 10px 28px rgba(19,41,75,.14);transform:translateY(-3px)}
 .chip:hover{background:#13294B!important;color:#FFFFFF!important}
 footer a:hover{color:#FFFFFF!important;text-decoration:underline}
 .link-more:hover{text-decoration:underline}
 input:focus,select:focus,textarea:focus{outline:2px solid #1E6FB8;outline-offset:1px}
+@keyframes waIn{0%{opacity:0;transform:translateY(24px) scale(.92)}70%{opacity:1;transform:translateY(-4px) scale(1.02)}100%{opacity:1;transform:none}}
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,162,68,.55)}100%{box-shadow:0 0 0 18px rgba(37,162,68,0)}}
+#wa-pop:not([hidden]){animation:waIn .5s ease-out both}
+a[aria-label="WhatsApp"]{animation:waPulse 1.8s ease-out infinite}
 </style>
 </head>
 <body>
@@ -206,7 +212,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #1E6FB8;outline-offset
 </div>
 
 </div>
-<script>setTimeout(function(){var p=document.getElementById("wa-pop");if(p&&!sessionStorage.getItem("waClosed"))p.hidden=false},15000);document.getElementById("wa-close").onclick=function(){document.getElementById("wa-pop").hidden=true;try{sessionStorage.setItem("waClosed","1")}catch(e){}};</script>
+<script>setTimeout(function(){var p=document.getElementById("wa-pop");if(p&&!sessionStorage.getItem("waClosed"))p.hidden=false},4000);document.getElementById("wa-close").onclick=function(){document.getElementById("wa-pop").hidden=true;try{sessionStorage.setItem("waClosed","1")}catch(e){}};</script>
 <script>
 document.querySelectorAll('form[data-wa]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
 var lines=[f.getAttribute('data-wa')];f.querySelectorAll('input,select,textarea').forEach(function(el){if(el.type==='submit'||el.type==='file')return;var v=el.type==='checkbox'?(el.checked?'да':''):el.value.trim();if(v){var l=el.closest('label');lines.push((l?l.childNodes[0].textContent.trim():el.name)+': '+v)}});
