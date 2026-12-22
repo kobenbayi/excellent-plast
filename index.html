@@ -120,16 +120,16 @@ a[aria-label="WhatsApp"]{animation:waPulse 1.8s ease-out infinite}
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 24px">
 <a class="card" href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
-<img src="assets/prof-bello60.jpg" alt="Bello 60" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; display: block">
-<div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Bello 60</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">Серия 60. [Камер, для чего подходит]</div></div>
+<img src="assets/p-bello60.jpg" alt="Bello 60" style="width: 100%; aspect-ratio: 9 / 7; object-fit: contain; display: block; background: #FFFFFF">
+<div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Bello 60</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">Монтажная ширина 60 мм</div></div>
 </a>
 <a class="card" href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
-<img src="assets/proflex-65.jpg" alt="Proflex 65" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; display: block">
-<div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Proflex 65</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">4 камеры · монтажная ширина 65 мм</div></div>
+<img src="assets/p-proflex65.jpg" alt="Proflex 65" style="width: 100%; aspect-ratio: 9 / 7; object-fit: contain; display: block; background: #FFFFFF">
+<div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Proflex 65</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">4 камеры, монтажная ширина 65 мм</div></div>
 </a>
 <a class="card" href="materials.html#profiles" style="background: #F3F6FA; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; color: #2B2F36">
-<img src="assets/proflex-75.jpg" alt="Proflex 75" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; display: block">
-<div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Proflex 75</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">5 камер · монтажная ширина 75 мм</div></div>
+<img src="assets/p-proflex75.jpg" alt="Proflex 75" style="width: 100%; aspect-ratio: 9 / 7; object-fit: contain; display: block; background: #FFFFFF">
+<div style="padding: 20px 24px"><h3 style="margin: 0 0 6px; font-size: 22px; color: #13294B">Proflex 75</h3><div style="font-size: 15px; color: #4A5568; line-height: 1.5">5 камер, монтажная ширина 75 мм</div></div>
 </a>
 </div>
 </section>
@@ -143,7 +143,7 @@ a[aria-label="WhatsApp"]{animation:waPulse 1.8s ease-out infinite}
 <form data-wa="Заявка на замер с сайта" style="flex: 1 1 460px; min-width: 0; display: flex; flex-wrap: wrap; gap: 12px">
 <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Имя<input type="text" name="Имя" required placeholder="Ваше имя" style="padding: 14px 16px; border: 0; border-radius: 4px; font-size: 16px; color: #2B2F36"></label>
 <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Телефон<input type="tel" name="Телефон" required placeholder="+7 ___ ___ __ __" style="padding: 14px 16px; border: 0; border-radius: 4px; font-size: 16px; color: #2B2F36"></label>
-<button class="btn btn-blue" type="button" style="flex: 1 1 100%; padding: 16px; background: #1E6FB8; color: #FFFFFF; border: 0; border-radius: 4px; font-size: 16px; font-weight: 600; cursor: pointer">Вызвать замерщика</button>
+<button class="btn btn-blue" type="submit" style="flex: 1 1 100%; padding: 16px; background: #1E6FB8; color: #FFFFFF; border: 0; border-radius: 4px; font-size: 16px; font-weight: 600; cursor: pointer">Вызвать замерщика</button>
 </form>
 </div>
 </section>
@@ -213,7 +213,7 @@ a[aria-label="WhatsApp"]{animation:waPulse 1.8s ease-out infinite}
 </div>
 
 </div>
-<script>setTimeout(function(){var p=document.getElementById("wa-pop");if(p)p.hidden=false},4000);document.getElementById("wa-close").onclick=function(){document.getElementById("wa-pop").hidden=true;try{sessionStorage.setItem("waClosed","1")}catch(e){}};</script>
+<script>(function(){var k="waShown",seen=false;try{seen=sessionStorage.getItem(k)==="1"}catch(e){}if(!seen)setTimeout(function(){var p=document.getElementById("wa-pop");if(p)p.hidden=false;try{sessionStorage.setItem(k,"1")}catch(e){}},4000);var c=document.getElementById("wa-close");if(c)c.onclick=function(){document.getElementById("wa-pop").hidden=true};})();</script>
 <script>
 document.querySelectorAll('form[data-wa]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
 var lines=[f.getAttribute('data-wa')];f.querySelectorAll('input,select,textarea').forEach(function(el){if(el.type==='submit'||el.type==='file')return;var v;if(el.type==='radio'){if(!el.checked)return;v=el.closest('label').textContent.trim();lines.push(el.name+': '+v);return}if(el.type==='checkbox'){if(el.checked)lines.push(el.name+': да');return}else if(el.tagName==='SELECT')v=el.options[el.selectedIndex].text;else v=el.value.trim();if(v){var l=el.closest('label');lines.push((l?l.childNodes[0].textContent.trim():el.name)+': '+v)}});
